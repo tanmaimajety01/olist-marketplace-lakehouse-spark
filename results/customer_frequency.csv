@@ -1,0 +1,5 @@
+orders_bucket,customers,share_of_customers,avg_days_first_to_last
+1,91832,0.96964,0.0
+2,2640,0.02788,80.6
+3,187,0.00197,144.0
+4+,48,0.00051,210.6

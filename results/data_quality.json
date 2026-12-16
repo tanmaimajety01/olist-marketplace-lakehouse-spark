@@ -1,0 +1,100 @@
+[
+  {
+    "name": "orders_pk_unique",
+    "severity": "hard",
+    "failing_rows": 0,
+    "description": "order_id is unique in silver.orders",
+    "passed": true
+  },
+  {
+    "name": "fact_grain_unique",
+    "severity": "hard",
+    "failing_rows": 0,
+    "description": "(order_id, order_item_id) is unique in the fact table",
+    "passed": true
+  },
+  {
+    "name": "orders_have_customer",
+    "severity": "hard",
+    "failing_rows": 0,
+    "description": "every order joins to a customer",
+    "passed": true
+  },
+  {
+    "name": "items_have_seller",
+    "severity": "hard",
+    "failing_rows": 0,
+    "description": "every order item joins to a seller",
+    "passed": true
+  },
+  {
+    "name": "purchase_ts_parsed",
+    "severity": "hard",
+    "failing_rows": 0,
+    "description": "purchase timestamp parsed for every order",
+    "passed": true
+  },
+  {
+    "name": "non_negative_amounts",
+    "severity": "hard",
+    "failing_rows": 0,
+    "description": "no negative price or freight",
+    "passed": true
+  },
+  {
+    "name": "review_score_range",
+    "severity": "hard",
+    "failing_rows": 0,
+    "description": "review scores are 1-5",
+    "passed": true
+  },
+  {
+    "name": "fact_rows_preserved",
+    "severity": "hard",
+    "failing_rows": 0,
+    "description": "no order items lost between bronze and silver",
+    "passed": true
+  },
+  {
+    "name": "delivered_without_date",
+    "severity": "soft",
+    "failing_rows": 8,
+    "description": "orders marked delivered but missing a delivery timestamp (excluded from delivery metrics)",
+    "passed": false
+  },
+  {
+    "name": "delivered_before_purchase",
+    "severity": "soft",
+    "failing_rows": 0,
+    "description": "delivery timestamp earlier than purchase",
+    "passed": true
+  },
+  {
+    "name": "orders_without_payment",
+    "severity": "soft",
+    "failing_rows": 1,
+    "description": "orders with no payment record",
+    "passed": false
+  },
+  {
+    "name": "orders_without_review",
+    "severity": "soft",
+    "failing_rows": 768,
+    "description": "orders with no review",
+    "passed": false
+  },
+  {
+    "name": "payment_vs_items_mismatch",
+    "severity": "soft",
+    "failing_rows": 249,
+    "description": "orders where payments differ from items + freight by more than R$1",
+    "passed": false
+  },
+  {
+    "name": "products_unknown_category",
+    "severity": "soft",
+    "failing_rows": 610,
+    "description": "products with no category in the source",
+    "passed": false
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "analysis_window": [
+    "2017-01-01",
+    "2018-09-01"
+  ],
+  "delivered_reviewed_orders": 95560,
+  "total_gmv_brl": 15683706.74,
+  "gmv_growth_jan_aug_2018_vs_2017": 1.4037,
+  "late_rate": 0.0667,
+  "avg_review_on_time": 4.291,
+  "avg_review_late": 2.271,
+  "low_review_share_on_time": 0.0925,
+  "low_review_share_late": 0.6242,
+  "avg_delivery_days": 12.5,
+  "avg_promised_days": 24.28,
+  "avg_days_delivered_before_estimate": 11.84,
+  "sellers_active": 3029,
+  "top_10pct_sellers_gmv_share": 0.6654,
+  "sellers_needed_for_50pct_gmv": 134,
+  "repeat_customer_share": 0.0304,
+  "slowest_states": [
+    {
+      "customer_state": "PA",
+      "avg_delivery_days": 23.76,
+      "late_rate": 0.1125,
+      "avg_review": 3.913
+    },
+    {
+      "customer_state": "MA",
+      "avg_delivery_days": 21.54,
+      "late_rate": 0.1753,
+      "avg_review": 3.829
+    },
+    {
+      "customer_state": "CE",
+      "avg_delivery_days": 21.24,
+      "late_rate": 0.1383,
+      "avg_review": 3.94
+    }
+  ],
+  "fastest_states": [
+    {
+      "customer_state": "SP",
+      "avg_delivery_days": 8.74,
+      "late_rate": 0.045,
+      "avg_review": 4.247
+    },
+    {
+      "customer_state": "PR",
+      "avg_delivery_days": 11.97,
+      "late_rate": 0.0406,
+      "avg_review": 4.241
+    },
+    {
+      "customer_state": "MG",
+      "avg_delivery_days": 11.99,
+      "late_rate": 0.0459,
+      "avg_review": 4.194
+    }
+  ],
+  "hive_partitioning": {
+    "partitions_in_table": 24,
+    "partition_filter_pushed": true
+  }
+}

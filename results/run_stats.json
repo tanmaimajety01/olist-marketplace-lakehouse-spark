@@ -1,0 +1,29 @@
+{
+  "bronze_row_counts": {
+    "orders": 99441,
+    "order_items": 112650,
+    "order_payments": 103886,
+    "order_reviews": 99224,
+    "customers": 99441,
+    "sellers": 3095,
+    "products": 32951,
+    "geolocation": 1000163,
+    "category_translation": 71
+  },
+  "bronze_s": 15.77,
+  "silver_s": {
+    "01_dimensions.sql": 1.66,
+    "02_orders.sql": 4.42,
+    "03_fact_order_items.sql": 2.89
+  },
+  "gold_s": {
+    "01_monthly_kpis.sql": 1.68,
+    "02_delivery_vs_review.sql": 0.62,
+    "03_state_logistics.sql": 1.75,
+    "04_seller_performance.sql": 2.14,
+    "05_category_performance.sql": 2.04,
+    "06_customer_repeat.sql": 1.14
+  },
+  "total_s": 38.96,
+  "machine": "Linux x86_64, Spark 3.5.3, local[*]"
+}
